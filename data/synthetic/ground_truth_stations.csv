@@ -1,0 +1,16 @@
+station_id,profile,start_rate,end_factor,swap_week,gap_weeks,first_car,second_car
+S01,normal,9.72,1.09,,0,V16,
+S02,busy,23.77,1.2,53,4,V17,V02
+S03,normal,9.79,0.97,,0,V03,
+S04,declining,8.98,0.31,,0,V11,
+S05,normal,10.14,1.03,29,0,V09,V06
+S06,normal,10.85,1.08,,0,V01,
+S07,new,8.0,1.0,,0,V07,
+S08,declining,8.39,0.32,,0,V21,
+S09,busy,23.48,1.34,,0,V05,
+S10,declining,9.41,0.28,37,6,V10,V12
+S11,normal,9.89,0.94,31,0,V13,V08
+S12,normal,6.77,1.04,55,0,V20,V04
+S13,normal,8.77,0.91,,0,V15,
+S14,busy,24.58,1.31,47,0,V19,V18
+S15,normal,8.33,0.91,,0,V14,

@@ -1,0 +1,13 @@
+# Raw exports and the anonymization key must never be committed
+data/raw/
+data/private/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+.vscode/
